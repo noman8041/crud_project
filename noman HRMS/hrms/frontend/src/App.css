@@ -1,0 +1,283 @@
+/* ===== Elite VIP Dark Theme (Fixed & Valid) ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+  background: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+  padding: 1.2rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  text-align: center;
+  background: linear-gradient(135deg, #facc15, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px; /* ✅ FIXED */
+  margin-bottom: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a,
+nav button {
+  color: #e5e7eb;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+nav a:hover {
+  background: rgba(34, 211, 238, 0.15);
+  color: #22d3ee;
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.4);
+}
+
+nav button {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+  border: none;
+  color: #fff;
+}
+
+nav button:hover {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.6);
+}
+
+/* ===== Main ===== */
+main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.dashboard-content {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 20px;
+  padding: 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #22d3ee, #facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: rgba(2, 6, 23, 0.8);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 1.2rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 40px rgba(250, 204, 21, 0.15);
+}
+
+.card h3 {
+  color: #facc15;
+  margin-bottom: 0.8rem;
+}
+
+.card p {
+  color: #94a3b8;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 0.7rem 2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #22d3ee, #0284c7);
+  color: #020617;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.6);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #facc15, #ca8a04);
+  color: #020617;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444, #7f1d1d);
+  color: white;
+}
+
+/* ===== Forms ===== */
+form {
+  background: rgba(2, 6, 23, 0.85);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+label {
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 0.7rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.2);
+}
+
+/* ===== Tables ===== */
+table {
+  width: 100%;
+  background: rgba(2, 6, 23, 0.85);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+th {
+  background: linear-gradient(135deg, #facc15, #ca8a04);
+  color: #020617;
+  text-transform: uppercase;
+}
+
+td,
+th {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+tr:hover {
+  background: rgba(34, 211, 238, 0.08);
+}
+
+/* ===== Status Messages ===== */
+.loading {
+  color: #22d3ee;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.error {
+  background: #7f1d1d;
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.success {
+  background: #065f46;
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+/* ===== VIP Elements ===== */
+.vip-badge {
+  background: linear-gradient(135deg, #facc15, #fde047);
+  color: #020617;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.75rem;
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #facc15, #fde047);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Animations ===== */
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .dashboard-content {
+    padding: 2rem;
+  }
+}
